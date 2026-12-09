@@ -1,45 +1,124 @@
-# FOOD SPOTTED IN THE FRIDGE
+======================================================================
+ MODULE 00 - A BUSY WEEK
+ EXERCISE 01 - THE FRIDGE
+======================================================================
 
-- Eggs
-- Milk
-- Cheese
-- Butter
-- Tomatoes
-- Cucumbers
-- Potatoes
-- Carrots
-- Onions
-- Bell peppers
-- Chicken breast
-- Rice
-- Pasta
-- Bread
-- Yogurt
+Household : 4 people (2 adults + 2 children aged 9 and 6)
+Day 3     : 5 people (Sam is coming for dinner, ALLERGIC TO NUTS)
+Rules     : max 30 min per dinner | extra shopping max €60
+Tastes    : the family likes mild, non-spicy food; the children love pasta,
+            rice and cheese; the adults like fresh salad with every dinner;
+            we cook with olive oil only.
+Currency  : prices in EUR and in Jordanian dinar (JOD), with
+            1 EUR = 0.83 JOD (approximate rate, used for estimates only)
 
-# DINNERS FOR THE NEXT 5 DAYS
+----------------------------------------------------------------------
+FOOD SPOTTED IN THE FRIDGE
+(identified from the photo fridge.png, not typed by hand)
 
-| Day | Dish | People | Fridge Items Used | Preparation Time |
-|---|---|---:|---|---|
-| Day 1 | Chicken and vegetable rice | 4 | Chicken, rice, carrots, onions, bell peppers | 30 minutes |
-| Day 2 | Creamy tomato pasta | 4 | Pasta, tomatoes, milk, cheese | 25 minutes |
-| Day 3 | Chicken and potato tray with salad | 5 | Chicken, potatoes, tomatoes, cucumbers | 30 minutes |
-| Day 4 | Vegetable omelette with cheese and toast | 4 | Eggs, cheese, tomatoes, bell peppers, bread | 20 minutes |
-| Day 5 | Chicken and vegetable wraps | 4 | Chicken, carrots, cucumbers, yogurt, bread | 25 minutes |
+Dairy & eggs
+  - Skyr (large tub)
+  - St Môret (spreadable cream cheese tub)
+  - Sliced cheese (2 packs)
+  - Eggs (5-6, in the door)
+  - Activia yoghurts (small pots)
+  - Lactel milk (carton) + a second bottle of fresh milk
+  - ⚠️ Alpro almond milk (carton in the door) -> CONTAINS NUTS (almonds)
 
-# SHOPPING LIST
+Meat & deli
+  - Sliced ham (packs)
+  - Cold cuts / charcuterie (bottom drawer)
 
-## Vegetables
-- Lettuce — 1.00 JOD
-- Garlic — 0.50 JOD
+Fruit
+  - Strawberries (punnet)
+  - Oranges
+  - Pears / apples (yellow-green fruit, drawer)
+  - Diced yellow fruit (pineapple or mango) and a mixed fruit / olive tub (unclear)
 
-## Dairy
-- Cooking cream — 1.50 JOD
+Vegetables & prepared salads
+  - Green salad / lettuce (several boxes)
+  - Grated carrots (box) + whole carrots (drawer)
+  - Red bell pepper + green bell pepper (drawer)
+  - Cherry tomatoes (2 boxes) + tomato salad
+  - ⚠️ Ready-made pasta salad / prepared salad tubs (labels unreadable -> may contain nuts or pesto)
 
-## Bakery
-- Tortilla wraps — 1.00 JOD
+Sauces, jars & spreads
+  - Heinz ketchup, yellow mustard, mayonnaise, green vinaigrette-type dressing
+  - Dark sauce bottle (door), jar of pickles / antipasti
+  - Jams (2 jars)
+  - ⚠️ Beige spread jar (door) -> unidentified, could be a nut spread -> treated as NOT SAFE
 
-## Pantry
-- Tomato sauce — 1.00 JOD
-- Olive oil — 3.00 JOD
+Drinks
+  - Evian water, San Pellegrino, orange juice (Pressade carton + bottle), Coca-Cola, 4 bottles of wine
 
-**Estimated Total: 8.00 JOD**
+----------------------------------------------------------------------
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day   | Dish                                                                                                                                                    | People | Fridge items used                                                                           | Preparation time |
+|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------------------------------------------------------------------------------------------|------------------|
+| Day 1 | Mild chicken and pepper stir-fry with rice                                                                                                              | 4      | Red and green bell peppers, whole carrots                                                    | 25 min           |
+| Day 2 | Creamy ham and cherry-tomato pasta (sauce made from St Môret), with a side salad                                                                        | 4      | St Môret, sliced ham, cherry tomatoes, green salad, a splash of milk                     | 20 min           |
+| Day 3 | Lemon-herb pan-fried chicken (thin fillets), plain rice (cook extra for Day 4) and a large fresh salad; strawberries with Skyr for dessert  ✅ NUT-FREE | 5      | Green salad boxes, cherry tomatoes, grated carrots, vinaigrette, strawberries, Skyr       | 30 min           |
+| Day 4 | Egg fried rice with vegetables and ham (uses the extra rice cooked on Day 3)                                                                             | 4      | 5-6 eggs, sliced ham, carrots                                                         | 20 min           |
+| Day 5 | Cheesy chicken and vegetable quesadillas with salad; oranges for dessert                                                                                 | 4      | Sliced cheese, green salad, tomato salad, oranges                                              | 25 min           |
+
+----------------------------------------------------------------------
+SHOPPING LIST
+
+Aisle: Meat & deli
+| Item           | Quantity | Used for     | Estimated price (EUR) | Estimated price (JOD) |
+|----------------|----------|--------------|-----------------------|-----------------------|
+| Chicken breast | 1.5 kg   | Days 1, 3, 5 | 11.50                 | 9.545                 |
+| Sliced ham     | 1 pack   | Day 4        | 2.80                  | 2.324                 |
+| Subtotal       |          |              | 14.30                 | 11.869                |
+
+Aisle: Fresh produce
+| Item                          | Quantity | Used for     | Estimated price (EUR) | Estimated price (JOD) |
+|-------------------------------|----------|--------------|-----------------------|-----------------------|
+| Lemons                        | 3        | Day 3        | 1.20                  | 0.996                 |
+| Garlic                        | 1 head   | Days 1, 3    | 0.60                  | 0.498                 |
+| Fresh herbs (parsley / thyme) | 1 bunch  | Day 3        | 1.50                  | 1.245                 |
+| Onions                        | 1 kg     | Days 1, 4, 5 | 1.50                  | 1.245                 |
+| Courgettes                    | 2        | Day 5        | 1.60                  | 1.328                 |
+| Cucumbers                     | 2        | Day 3 salad  | 1.40                  | 1.162                 |
+| Lettuce                       | 1 head   | Day 3 salad  | 1.20                  | 0.996                 |
+| Subtotal                      |          |              | 9.00                  | 7.470                 |
+
+Aisle: Dairy
+| Item                                  | Quantity | Used for | Estimated price (EUR) | Estimated price (JOD) |
+|---------------------------------------|----------|----------|-----------------------|-----------------------|
+| Grated cheese (emmental / mozzarella) | 200 g    | Day 5    | 2.50                  | 2.075                 |
+| Subtotal                              |          |          | 2.50                  | 2.075                 |
+
+Aisle: Frozen
+| Item              | Quantity | Used for | Estimated price (EUR) | Estimated price (JOD) |
+|-------------------|----------|----------|-----------------------|-----------------------|
+| Peas and corn mix | 450 g    | Day 4    | 1.80                  | 1.494                 |
+| Subtotal          |          |          | 1.80                  | 1.494                 |
+
+Aisle: Dry goods & pantry
+| Item                        | Quantity | Used for     | Estimated price (EUR) | Estimated price (JOD) |
+|-----------------------------|----------|--------------|-----------------------|-----------------------|
+| Long-grain rice             | 1 kg     | Days 1, 3, 4 | 2.50                  | 2.075                 |
+| Pasta (penne)               | 500 g    | Day 2        | 1.20                  | 0.996                 |
+| Flour tortillas (pack of 8) | 1 pack   | Day 5        | 2.30                  | 1.909                 |
+| Soy sauce (mild)            | 1 bottle | Days 1, 4    | 2.20                  | 1.826                 |
+| Olive oil                   | 500 ml   | All days     | 4.50                  | 3.735                 |
+| Subtotal                    |          |              | 12.70                 | 10.541                |
+
+Total: 40.30 EUR = 33.449 JOD   (budget: max 60.00 EUR = 49.800 JOD)  ✅ under budget
+Check: 11.50 + 2.80 + 1.20 + 0.60 + 1.50 + 1.50 + 1.60 + 1.40 + 1.20 + 2.50 + 1.80 + 2.50 + 1.20 + 2.30 + 2.20 + 4.50 = 40.30
+
+----------------------------------------------------------------------
+NUT SAFETY CHECK (SAM, DAY 3)
+
+⚠️ Items in the fridge that contain nuts or may contain nuts (NOT used in any dinner):
+  - ⚠️ Alpro almond milk ........ contains ALMONDS -> never used; the milk used in cooking is the Lactel carton
+  - ⚠️ Beige spread jar (door) ... unidentified, possible nut spread -> not used
+  - ⚠️ Ready-made pasta salad / prepared salad tubs ... labels unreadable, may contain pesto or nuts -> not used
+  - ⚠️ Sauces / dressings (vinaigrette, dark sauce) ... only used after reading the label (no nuts, no "may contain nuts")
+
+Day 3 ingredients, checked one by one: chicken, lemon, herbs, garlic, rice, olive oil,
+lettuce, cherry tomatoes, grated carrots, cucumber, strawberries, Skyr -> none contains nuts. ✅
+Before cooking, read the label of every packaged item (vinaigrette, Skyr, soy sauce, tortillas)
+for "nuts" or "may contain traces of nuts". No pesto, no nut oil, no nut-based spread on Day 3.
