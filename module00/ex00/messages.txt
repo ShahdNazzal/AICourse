@@ -8,7 +8,7 @@ MESSAGE 1
 
 MESSAGE 2
 
-- Tool used: Gemini
+- Tool used: ChatGPT
 - Original prompt: dinner idea
 - Result: The AI suggested a general dinner recipe without considering the number of people, available ingredients, or preparation time.
 - Improved prompt: I need a quick and easy dinner idea for my family of four: two adults and two children aged 9 and 6. We are currently preparing to move house, so I have limited time. Suggest a healthy, child-friendly meal that takes no more than 30 minutes to prepare, uses simple ingredients, and includes a short ingredient list and step-by-step instructions.
