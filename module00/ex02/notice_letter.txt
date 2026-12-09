@@ -1,29 +1,59 @@
-Alex Morgan  
-27 Towel Avenue, 3rd Floor, Left Door  
-Light City, Ursa Minor Beta
+======================================================================
+ NOTICE LETTER  |  notice_letter.txt
+======================================================================
 
-Vogsphere Lettings  
-Office 4812-B, Administrative Tower No. 9  
-Vogsphere
+Nora Valden
+Flat, 3rd floor, Light City, Ursa Minor Beta
+[STREET ADDRESS OF THE FLAT]
+Phone: [PHONE]   |   Email: [EMAIL]
 
-Sent by: Hand delivery against a signed receipt
 
-Subject: Notice of Termination of Rental Agreement
+                                            Vogsphere Lettings
+                                            For the attention of
+                                            Mr Plurg Jeltzbaum
+                                            Office 4812-B, Administrative Tower
+                                            no. 9, Vogsphere
 
-Light City, [Date]
 
-Dear Mr. Plurg Jeltzbaum,
+Sent by: recorded delivery with acknowledgement of receipt
 
-I am writing to formally notify you of my intention to terminate my rental agreement for the property located at 27 Towel Avenue, 3rd Floor, Left Door, Light City, Ursa Minor Beta.
+Subject: Notice to terminate my tenancy - reduced notice period of one
+         month (Article L-213 of the Housing Code)
 
-Under Housing Code L-213(1), I am entitled to a reduced notice period of one month because the property is located in Light City, which is listed as a high-demand rental area in the Housing Code appendix.
+Light City, 9 December 7419
 
-Therefore, I am exercising my right to the one-month notice period. Supporting proof of the property's location is attached to this notice.
+----------------------------------------------------------------------
 
-Please acknowledge receipt of this letter by signing the attached receipt.
+Dear Sir,
 
-Thank you for your cooperation.
+I am writing to give you notice that I am terminating the tenancy
+agreement of the unfurnished flat I rent from you as my main residence in
+Light City (tenancy agreement signed on 20 August 7412).
 
-Sincerely,
+I am requesting the REDUCED NOTICE PERIOD OF ONE MONTH, under Article L-213
+of the Housing Code of the Galactic Union, for two reasons:
 
-Alex Morgan
+  1. The flat is located in Light City, a high-demand rental area listed
+     in the appendix to Title I (Article L-213, 1°).
+  2. My employer, Lumio, is relocating its headquarters to the planet
+     Magrathea and I am following it (Article L-213, 2°).
+
+As required by Article L-213, I enclose the proof of these reasons:
+  - a copy of the tenancy agreement showing the location of the flat;
+  - a certificate from Lumio confirming the relocation of its headquarters.
+
+According to Article L-214, the notice period starts on the day you
+receive this letter. The notice period will therefore end one month after
+receipt, and I plan to leave the flat on 12 January 7420. I will contact
+you to arrange the inventory of fixtures and the handover of the keys.
+
+Please acknowledge receipt of this letter and confirm the end date of the
+tenancy.
+
+Yours faithfully,
+
+----------------------------------------------------------------------
+
+Signature: Nora Valden
+
+Enclosures: 2 (copy of the tenancy agreement; employer's certificate)
