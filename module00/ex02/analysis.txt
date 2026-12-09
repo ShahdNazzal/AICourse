@@ -1,47 +1,91 @@
-# LEASE ANALYSIS
+======================================================================
+ MODULE 00 - A BUSY WEEK
+ EXERCISE 02 - THE PAPERWORK  |  analysis.txt
+======================================================================
 
-## 1. Notice Period
+Sources used: the lease (Vogsphere Lettings) and the extract of the Housing
+Code of the Galactic Union (Book II, Title I). Personal data was hidden
+before the documents were sent to the AI ([NAME], [DATE], [ID], [PHONE],
+[EMAIL], [ACCOUNT]).
 
-According to Article 6.1 of the lease, the standard notice period is 3 months.
+----------------------------------------------------------------------
+1. NOTICE PERIOD IN THE LEASE
+----------------------------------------------------------------------
+The lease (Article 6.1 - Notice given by the tenant) requires a notice
+period of THREE (3) MONTHS.
+  - This matches the general rule of Article L-212 of the Housing Code.
+  - Form required (lease art. 6.1 and Housing Code art. L-214): recorded
+    delivery with acknowledgement of receipt, bailiff's notice, or hand
+    delivery against a signed receipt.
+  - With 3 months' notice, I would pay about 2 extra months of rent for a
+    home I no longer live in (move in 5 weeks).
 
-However, Housing Code L-213 allows the tenant to reduce the notice period to 1 month if the property is located in a high-demand rental area.
+----------------------------------------------------------------------
+2. REDUCED NOTICE PERIOD
+----------------------------------------------------------------------
+- Possible: yes
 
-Light City is listed in the Housing Code appendix as a high-demand area.
+- Reason(s):
+  1) The flat is in Light City (Ursa Minor Beta), which is listed as a
+     high-demand rental area in the appendix of the title.
+  2) My employer, Lumio, is relocating its headquarters to Magrathea and I
+     am following it (relocation by the employer).
+  Not applicable: health reason (L-213 3°) and galactic solidarity allowance
+  (L-213 4°).
 
-Therefore, the tenant is eligible for a 1-month notice period.
+- Article(s) of the Housing Code:
+  Article L-213 - Reduced notice. Quote: "The notice period is reduced to
+  one month in the following cases: 1° the home is located in a high-demand
+  rental area, as listed in the appendix to this title; 2° the tenant gets a
+  first job, is relocated by their employer, loses their job, or finds a new
+  job after losing one; [...]"
+  Condition (end of L-213): "A tenant who claims a reduced notice period
+  must state the reason in their notice letter and provide proof of it when
+  sending the letter. Otherwise, the three-month notice period applies."
+  -> The letter must state the reason AND enclose proof (lease showing the
+     Light City address; certificate from Lumio about the relocation).
 
-## 2. Notice Delivery
+----------------------------------------------------------------------
+3. EARLIEST DEPARTURE
+----------------------------------------------------------------------
+- Letter sent: today (9 December 7419), by recorded delivery with
+  acknowledgement of receipt
 
-According to Housing Code L-214, the notice period starts when the landlord receives the notice, not when it is sent.
+- Estimated receipt by the landlord: in 2 days (11 December 7419)
 
-The notice can be delivered by:
-- Recorded delivery with acknowledgement of receipt.
-- Bailiff notification.
-- Hand delivery against a signed receipt.
+- Earliest possible departure: in 1 month and 2 days (11 January 7420)
 
-For this case, hand delivery against a signed receipt is recommended.
+- Compatible with the move in 5 weeks: yes
 
-## 3. Estimated Departure Date
+- Explanation:
+  * Article L-214: the notice period starts the day the landlord RECEIVES
+    the letter, not the day it is sent.
+  * Reduced notice = 1 month from receipt: 11 December 7419 -> 11 January 7420.
+  * The move is planned in 5 weeks (about 13 January 7420), so the flat can
+    be left in time. Safety margin: about 2 days.
+  * With 3 months' notice, the end date would be about 11 March 7420: roughly
+    2 months of rent for nothing.
+  * Article L-215: the tenant only owes rent and charges for the duration of
+    the notice period, so no extra rent is due after 11 January 7420
+    (unless a new tenant moves in earlier with the landlord's agreement).
 
-Assuming the notice is delivered and received today, the 1-month notice period starts today.
+----------------------------------------------------------------------
+4. FORBIDDEN CLAUSES
+----------------------------------------------------------------------
+| Lease clause (article)          | What it says                                                                               | Housing Code article that forbids it | Why it is forbidden                                                                            |
+|---------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------|------------------------------------------------------------------------------------------------|
+| Article 4.1 - Method of payment | The tenant must pay the rent exclusively by direct debit.                                  | Article L-220 a)                     | A clause requiring payment by direct debit is deemed unwritten.                                |
+| Article 4.2 - Late payment      | Any late payment automatically incurs a penalty of 10% of the rent per week of delay.      | Article L-220 b)                     | Penalties or fines for late payment of rent or charges are forbidden.                          |
+| Article 7.3 - Insurance         | The tenant must insure the home exclusively with VOGON INSURANCE, partner of the landlord. | Article L-220 d)                     | The tenant cannot be forced to use an insurer chosen by the landlord.                          |
+| Article 7.5 - Pets              | Keeping any pet whatsoever is strictly forbidden.                                          | Article L-220 c)                     | Pets cannot be banned, except dangerous species (e.g. the Ravenous Bugblatter Beast of Traal). |
 
-The tenant can leave after one month, provided the notice is properly delivered and proof of eligibility is attached.
+Article L-220: any clause listed above is "deemed unwritten". It has no
+effect, and the rest of the contract continues to apply. Article L-210 says
+these rules are mandatory: no contract may depart from them to the
+detriment of the tenant.
 
-## 4. Illegal Lease Clauses
-
-| Lease Article | Lease Requirement | Housing Code | Result |
-|---|---|---|---|
-| Article 4.1 | Rent must be paid exclusively by direct debit. | L-220(a) | Forbidden |
-| Article 4.2 | A penalty of 10% of rent per week for late payment. | L-220(b) | Forbidden |
-| Article 7.3 | Insurance must be purchased exclusively from VOGON INSURANCE. | L-220(d) | Forbidden |
-| Article 7.5 | Pets are strictly forbidden. | L-220(c) | Forbidden |
-
-According to the Housing Code, these clauses are considered unwritten and have no legal effect. The rest of the lease remains valid.
-
-## 5. Conclusion
-
-The tenant can legally use a 1-month notice period because the property is located in Light City, a listed high-demand area.
-
-The notice must clearly state this reason and include supporting proof when delivered.
-
-The four lease clauses listed above are forbidden under Housing Code L-220 and are therefore unenforceable.
+Clauses checked and NOT forbidden: security deposit of one month's rent,
+duty to maintain the home, ban on altering the home without written consent
+(consistent with Article L-218).
+Note: L-220 e) (inventory fees) does not apply: the lease does not make the
+tenant pay for the inventory of fixtures.
