@@ -1,0 +1,25 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: The AI generated a general professional email template asking the boss for something, without knowing the specific situation.
+- Improved prompt: I am a project manager at Lumio, a company that makes lamps and light fittings. Our company is moving its headquarters from Light City to Magrathea in five weeks, and I have decided to move with the company. Write a polite and professional email to my manager, Marek, asking about the exact moving date, travel arrangements, accommodation, what employees need to prepare, and which expenses the company will cover. Keep the email clear and concise.
+- Result: The AI generated a professional email addressed to Marek, asking for clarification about the relocation date, travel arrangements, accommodation, employee responsibilities, and covered expenses.
+- What made the difference: Providing the work context, the recipient's name, and specific questions made the email more relevant and useful.
+
+MESSAGE 2
+
+- Tool used: Gemini
+- Original prompt: dinner idea
+- Result: The AI suggested a general dinner recipe without considering the number of people, available ingredients, or preparation time.
+- Improved prompt: I need a quick and easy dinner idea for my family of four: two adults and two children aged 9 and 6. We are currently preparing to move house, so I have limited time. Suggest a healthy, child-friendly meal that takes no more than 30 minutes to prepare, uses simple ingredients, and includes a short ingredient list and step-by-step instructions.
+- Result: The AI suggested a simple family-friendly dinner that could be prepared in less than 30 minutes, with ingredients and clear cooking instructions.
+- What made the difference: Specifying the family size, children's ages, time limit, and situation helped the AI suggest a more suitable meal.
+
+MESSAGE 3
+
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: The AI provided a general explanation of pensions using formal terms that might be difficult for a child to understand.
+- Improved prompt: My 9-year-old child asked me why their grandmother no longer works and how she gets money to live. Explain what a pension is in very simple language that a 9-year-old can understand. Use a relatable example and keep the explanation short and friendly.
+- Result: The AI explained that a pension is money a person receives after working for many years, helping them pay for their needs when they are older and no longer working.
+- What made the difference: Giving the AI the child's age and the reason for the question helped it adapt the language and explanation to the child's level.

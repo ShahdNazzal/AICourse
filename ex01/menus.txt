@@ -1,0 +1,45 @@
+# FOOD SPOTTED IN THE FRIDGE
+
+- Eggs
+- Milk
+- Cheese
+- Butter
+- Tomatoes
+- Cucumbers
+- Potatoes
+- Carrots
+- Onions
+- Bell peppers
+- Chicken breast
+- Rice
+- Pasta
+- Bread
+- Yogurt
+
+# DINNERS FOR THE NEXT 5 DAYS
+
+| Day | Dish | People | Fridge Items Used | Preparation Time |
+|---|---|---:|---|---|
+| Day 1 | Chicken and vegetable rice | 4 | Chicken, rice, carrots, onions, bell peppers | 30 minutes |
+| Day 2 | Creamy tomato pasta | 4 | Pasta, tomatoes, milk, cheese | 25 minutes |
+| Day 3 | Chicken and potato tray with salad | 5 | Chicken, potatoes, tomatoes, cucumbers | 30 minutes |
+| Day 4 | Vegetable omelette with cheese and toast | 4 | Eggs, cheese, tomatoes, bell peppers, bread | 20 minutes |
+| Day 5 | Chicken and vegetable wraps | 4 | Chicken, carrots, cucumbers, yogurt, bread | 25 minutes |
+
+# SHOPPING LIST
+
+## Vegetables
+- Lettuce — 1.00 JOD
+- Garlic — 0.50 JOD
+
+## Dairy
+- Cooking cream — 1.50 JOD
+
+## Bakery
+- Tortilla wraps — 1.00 JOD
+
+## Pantry
+- Tomato sauce — 1.00 JOD
+- Olive oil — 3.00 JOD
+
+**Estimated Total: 8.00 JOD**
